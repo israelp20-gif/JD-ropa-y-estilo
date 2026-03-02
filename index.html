@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>JD Sudaderas final</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Catálogo Completo</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body{
+  margin:0;
+  font-family:'Poppins',sans-serif;
+  background:#cfe9ff;
+}
+
+.logo-container{
+  text-align:center;
+  margin-top:30px;
+}
+.logo{
+  width:140px;
+  height:140px;
+  border-radius:50%;
+  object-fit:cover;
+  box-shadow:0 15px 35px rgba(0,0,0,0.2);
+  border:4px solid white;
+}
+
+h1{
+  text-align:center;
+  font-family:'Great Vibes',cursive;
+  font-size:60px;
+  margin:20px 0 10px;
+  color:#1e4f8a;
+}
+
+.titulo-marca{
+  font-family:'Poppins',sans-serif;
+  font-size:40px;
+  font-weight:600;
+  text-align:center;
+  margin-top:20px;
+  color:#1e4f8a;
+}
+
+#btn-volver{
+  display:none;
+  margin:10px auto;
+  padding:8px 20px;
+  border:none;
+  border-radius:8px;
+  background:#1e4f8a;
+  color:white;
+  cursor:pointer;
+}
+
+.catalogo, .marca{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:30px;
+  padding:40px;
+  max-width:1300px;
+  margin:auto;
+}
+
+.card{
+  background:white;
+  border-radius:20px;
+  overflow:hidden;
+  text-align:center;
+  box-shadow:0 15px 35px rgba(0,0,0,0.15);
+  transition:all 0.3s ease;
+  cursor:pointer;
+  padding-bottom:15px;
+}
+
+.card:hover{
+  transform:translateY(-8px);
+}
+
+.card img{
+  width:100%;
+  height:260px;
+  object-fit:cover;
+}
+
+.marca{
+  display:none;
+}
+
+.redes{
+  margin:20px 0;
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.redes a{
+  text-decoration:none;
+  padding:12px 25px;
+  border-radius:30px;
+  color:white;
+  font-weight:600;
+  transition:0.3s;
+}
+
+.facebook{ background:#1877f2; }
+.whatsapp{ background:#25d366; }
+
+.redes a:hover{
+  transform:scale(1.1);
+}
+</style>
+</head>
+
+<body>
+
+<div class="logo-container">
+  <img src="https://i.postimg.cc/VL0N1yZB/Captura-de-pantalla-2026-02-26-134807.png" class="logo">
+</div>
+
+<h1 id="main-title">Catálogo</h1>
+<button id="btn-volver">← Volver</button>
+
+<!-- CATÁLOGO PRINCIPAL -->
+<div class="catalogo" id="catalogo">
+
+  <div class="card" onclick="mostrarMarca('essential')">
+    <img src="https://i.ibb.co/wNrfscFf/IMG-7097.jpg">
+    <h2>Essential</h2>
+  </div>
+
+  <div class="card" onclick="mostrarMarca('adidas')">
+    <img src="https://i.ibb.co/sddhB1by/IMG-7101.jpg">
+    <h2>Adidas</h2>
+  </div>
+
+  <div class="card" onclick="mostrarMarca('nike')">
+    <img src="https://i.ibb.co/1GtQSVhm/IMG-7105.jpg">
+    <h2>Nike</h2>
+  </div>
+
+  <div class="card" onclick="mostrarMarca('thenorthface')">
+    <img src="https://i.ibb.co/Kx4G96Bf/IMG-7110.jpg">
+    <h2>The North Face</h2>
+  </div>
+
+</div>
+
+<!-- ESSENTIAL -->
+<div class="marca" id="essential">
+  <div class="card"><img src="https://i.ibb.co/wNrfscFf/IMG-7097.jpg"><h2>Essential Negra</h2></div>
+  <div class="card"><img src="https://i.ibb.co/YFtzxybr/IMG-7098.jpg"><h2>Essential Blanca</h2></div>
+  <div class="card"><img src="https://i.ibb.co/ZpCXtNcZ/IMG-7099.jpg"><h2>Essential Gris</h2></div>
+  <div class="card"><img src="https://i.ibb.co/HRrXXQh/IMG-7100.jpg"><h2>Essential Beige</h2></div>
+
+  <div class="redes">
+    <a href="https://www.facebook.com/share/1KXKA8yrA9/?mibextid=wwXIfr" target="_blank" class="facebook">Facebook</a>
+    <a href="https://wa.me/526644800640" target="_blank" class="whatsapp">WhatsApp</a>
+  </div>
+</div>
+
+<!-- ADIDAS -->
+<div class="marca" id="adidas">
+  <div class="card"><img src="https://i.ibb.co/sddhB1by/IMG-7101.jpg"><h2>Adidas Negra</h2></div>
+  <div class="card"><img src="https://i.ibb.co/N6Z0tnwd/IMG-7102.jpg"><h2>Adidas Blanca</h2></div>
+  <div class="card"><img src="https://i.ibb.co/5XjBg0kt/IMG-7103.jpg"><h2>Adidas Gris</h2></div>
+  <div class="card"><img src="https://i.ibb.co/q3nnL1MG/IMG-7104.jpg"><h2>Adidas Azul</h2></div>
+
+  <div class="redes">
+    <a href="https://www.facebook.com/share/1KXKA8yrA9/?mibextid=wwXIfr" target="_blank" class="facebook">Facebook</a>
+    <a href="https://wa.me/526644800640" target="_blank" class="whatsapp">WhatsApp</a>
+  </div>
+</div>
+
+<!-- NIKE -->
+<div class="marca" id="nike">
+  <div class="card"><img src="https://i.ibb.co/1GtQSVhm/IMG-7105.jpg"><h2>Nike Gris</h2></div>
+  <div class="card"><img src="https://i.ibb.co/YB1cNVXS/IMG-7107.jpg"><h2>Nike Negra</h2></div>
+  <div class="card"><img src="https://i.ibb.co/dwTMkX4C/IMG-7108.jpg"><h2>Nike Blanca</h2></div>
+  <div class="card"><img src="https://i.ibb.co/yFryV18x/IMG-7109.jpg"><h2>Nike Azul</h2></div>
+
+  <div class="redes">
+    <a href="https://www.facebook.com/share/1KXKA8yrA9/?mibextid=wwXIfr" target="_blank" class="facebook">Facebook</a>
+    <a href="https://wa.me/526644800640" target="_blank" class="whatsapp">WhatsApp</a>
+  </div>
+</div>
+
+<!-- THE NORTH FACE -->
+<div class="marca" id="thenorthface">
+  <div class="card"><img src="https://i.ibb.co/Kx4G96Bf/IMG-7110.jpg"><h2>TNF Negra</h2></div>
+  <div class="card"><img src="https://i.ibb.co/VWg04zMR/IMG-7111.jpg"><h2>TNF Blanca</h2></div>
+  <div class="card"><img src="https://i.ibb.co/ym0SNKCC/IMG-7112.jpg"><h2>TNF Gris</h2></div>
+  <div class="card"><img src="https://i.ibb.co/rGkmWs5P/IMG-7113.jpg"><h2>TNF Azul</h2></div>
+
+  <div class="redes">
+    <a href="https://www.facebook.com/share/1KXKA8yrA9/?mibextid=wwXIfr" target="_blank" class="facebook">Facebook</a>
+    <a href="https://wa.me/526644800640" target="_blank" class="whatsapp">WhatsApp</a>
+  </div>
+</div>
+
+<script>
+const catalogo=document.getElementById("catalogo");
+const btnVolver=document.getElementById("btn-volver");
+const mainTitle=document.getElementById("main-title");
+const marcas=document.querySelectorAll(".marca");
+
+function mostrarMarca(id){
+  catalogo.style.display="none";
+  marcas.forEach(m=>m.style.display="none");
+  document.getElementById(id).style.display="grid";
+  btnVolver.style.display="block";
+  mainTitle.textContent=id.toUpperCase();
+  mainTitle.classList.add("titulo-marca");
+}
+
+btnVolver.onclick=()=>{
+  marcas.forEach(m=>m.style.display="none");
+  catalogo.style.display="grid";
+  mainTitle.textContent="Catálogo";
+  mainTitle.classList.remove("titulo-marca");
+  btnVolver.style.display="none";
+};
+</script>
+
+</body>
+</html>
+    
+  </body>
+  
+</html>
